@@ -11,7 +11,7 @@ const textCopy = [...text];
   return (
     <div className={Classes.FrequentlyAsked}>
         <h2>Frequently Asked Questions</h2>
-        {textCopy.map((text)=><FrequentlyAskedText text={text}/>)}     
+        {textCopy.map((text , index )=><FrequentlyAskedText text={text} key={index}/>)}     
     </div>
   )
 }

@@ -12,9 +12,9 @@ const AboutTwo = () => {
                     The difference in foods, diversity and distinction in taste makes 
                     us the first in the world to prepare the most delicious foods at 
                 </p>
-                <span><i class="fa-solid fa-check"></i> Etiam sed dolor ac diam volutpat.</span>
-                <span><i class="fa-solid fa-check"></i> Erat volutpat aliquet imperdiet.</span>
-                <span><i class="fa-solid fa-check"></i>purus a odio finibus bibendum.</span>
+                <span> <i className="fa-solid fa-check"></i> Etiam sed dolor ac diam volutpat.</span>
+                <span> <i className="fa-solid fa-check"></i> Erat volutpat aliquet imperdiet.</span>
+                <span> <i className="fa-solid fa-check"></i> purus a odio finibus bibendum.</span>
                 <button>Learn More</button>
             </div>
 

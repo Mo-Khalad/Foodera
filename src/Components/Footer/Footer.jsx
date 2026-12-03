@@ -13,8 +13,8 @@ const Foooter = () => {
         <ul className={Classes.icons}>
             <li><i className="fa-brands fa-facebook"></i></li>
             <li><i className="fa-brands fa-twitter"></i></li>
-            <li><i class="fa-brands fa-instagram"></i></li>
-            <li><i class="fa-brands fa-youtube"></i></li>
+            <li><i className="fa-brands fa-instagram"></i></li>
+            <li><i className="fa-brands fa-youtube"></i></li>
         </ul>
         <ul className={Classes.text}>
             <li>© 2021. Foodera. All rights reserved.</li>

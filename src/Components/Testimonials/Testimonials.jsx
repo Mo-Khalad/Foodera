@@ -24,7 +24,7 @@ const Testimonials = () => {
            slidesPerView={1}
            pagination={{ clickable: true }}
           >
-              {imagesCopy.map((image)=> <SwiperSlide> <TestimonialsCover image={image}/></SwiperSlide>)}
+              {imagesCopy.map((image , index)=> <SwiperSlide key={index}> <TestimonialsCover image={image}/></SwiperSlide>)}
             </Swiper>  
          </div>
    </>          

@@ -16,8 +16,6 @@ const About = () => {
             </p>
             <button>Learn More</button>
 
-
-
         </div>
       
     </div>

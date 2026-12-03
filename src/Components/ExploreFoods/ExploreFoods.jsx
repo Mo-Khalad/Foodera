@@ -25,7 +25,7 @@ const ExploreFoods = () => {
     </div>
 
    <div className={Classes.cardProduct}>
-     {dataExploreFoodsCopy.map(({image , text})=><DataExploreFoods image={image} text={text}/>)}
+     {dataExploreFoodsCopy.map(({image , text} , index)=><DataExploreFoods key={index} image={image} text={text}/>)}
    </div>
 
    </>
